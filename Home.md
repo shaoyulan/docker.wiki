@@ -9,6 +9,12 @@ Docker容器技術本身是基於linux的。
 3. 安裝docker desktop
 4. 命令列執行 docker version 檢查是否成功安裝
 
+#### 獲取image3種方式 ####
+
+* 從registry (例如 Docker Hub)
+* 從image file 
+* 從docker file (`這是最常使用也重要的方式`)
+
 #### 命令 ####
 
 * docker : 顯示docker命令有哪些用法
@@ -20,6 +26,12 @@ Docker容器技術本身是基於linux的。
 * docker attach [docker id]: 重新attach某個container
 * docker container run -it: 創建容器，並進入交互模式
 * docker container exec -it: 以交互模式進入一個已建立好的容器
+* docker image pull [image name]: 下載image
+* docker image pull [image name]:1.20.0 : 下載版本號為1.20.0的image
+* docker image ls:列出image列表
+* docker image rm [image id]: 刪除image
+* docker image save [image name]: 將Image導出
+* docker image load -i [image name path]: 將Image導入
 
 #### Attatched vs Detached ####
 
