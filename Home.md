@@ -32,6 +32,11 @@ Docker容器技術本身是基於linux的。
 * docker image rm [image id]: 刪除image
 * docker image save [image name]: 將Image導出
 * docker image load -i [image name path]: 將Image導入
+* docker image build -t [image name] .: 建立image
+* docker image -t [image 1] [image 2]: 從image1建立image2
+* docker login: 登入docker hub
+* docker image push [image name]: 將image推上docker hub
+* docker container commit [container id] [image name]: 將container建立成image
 
 #### Attatched vs Detached ####
 
