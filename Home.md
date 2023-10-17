@@ -37,6 +37,8 @@ Docker容器技術本身是基於linux的。
 * docker login: 登入docker hub
 * docker image push [image name]: 將image推上docker hub
 * docker container commit [container id] [image name]: 將container建立成image
+* docker system prune -f 清理所有已藤用的容器
+* docker system prune -a 刪除所有沒有在使用的image
 
 #### Attatched vs Detached ####
 
